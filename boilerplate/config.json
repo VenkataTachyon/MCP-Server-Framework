@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://dev322775.service-now.com/api/now/table",
+  "username": "admin",
+  "password": "H%uvJxH3/bV1",
+  "timeout": 30000
+}

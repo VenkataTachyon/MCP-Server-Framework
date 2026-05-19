@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# VSCode
+.vscode/
+
+# Coverage
+coverage/
+
+# Package Locks (optional)
+# package-lock.json

@@ -1,0 +1,27 @@
+{
+  "name": "postgres-inventory-mcp",
+  "version": "1.0.0",
+  "description": "PostgreSQL Inventory MCP Server",
+  "type": "module",
+  "scripts": {
+    "db:seed": "node db/seed.js",
+    "api": "node api-server.js",
+    "start": "node mcp-server.js",
+    "dev": "nodemon mcp-server.js"
+  },
+  "dependencies": {
+    "@ashokreddy1828/sf-react-ui": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.21.2",
+    "pg": "^8.11.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
